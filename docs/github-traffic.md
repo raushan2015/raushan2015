@@ -14,7 +14,21 @@ The collector stores daily observations in
 [data/github-traffic.json](../data/github-traffic.json) and updates the
 traffic section in the profile [README.md](../README.md), plus both existing terminal-style SVG cards. The card shows 14-day views/clones for repositories updated in the latest run, tracked cumulative view/clone events, coverage and the UTC sample date. The pre-existing repos, stars, commits and followers values are preserved during traffic-only refreshes. Visibility is checked before querying any traffic endpoint; historical data previously published in Git history cannot be made private retroactively.
 
-## Required secret
+## Daily run on the server
+
+The server's `raushan2015-traffic.timer` starts collection at 13:20 Japan
+time (04:20 UTC) each day. It catches up after downtime. The service uses
+the server's GitHub CLI login to read traffic, refresh the README and both
+cards in a temporary checkout, and push the generated files to `main`.
+GitHub-blocked repositories (HTTP 451) are skipped during visibility checks.
+
+Run `systemctl start raushan2015-traffic.service` for an immediate refresh.
+Use `journalctl -u raushan2015-traffic.service` for logs and
+`systemctl list-timers raushan2015-traffic.timer` for the next run.
+The service uses copies of the collector and card scripts installed in
+`/usr/local/lib/raushan2015-traffic/`. Refresh those copies after editing the scripts.
+
+## Optional manual run on GitHub Actions
 
 Create a fine-grained personal access token owned by `raushan2015`:
 
@@ -31,13 +45,11 @@ written to the repository or exposed to the public. The workflow's built-in
 `GITHUB_TOKEN` has `contents: write` permission to commit the generated
 history and updated README.
 
-## Run it
+After setting the secret:
 
 1. Open the repository's **Actions** tab.
 2. Select **Collect GitHub Traffic**.
 3. Choose **Run workflow**.
-
-The workflow also runs every day at 04:20 UTC (13:20 Japan time).
 
 ## Important limitations
 

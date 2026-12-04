@@ -1,9 +1,6 @@
 name: Collect GitHub Traffic
 
 on:
-  # GitHub Actions cron is UTC. 04:20 UTC = 13:20 Japan time.
-  schedule:
-    - cron: "20 4 * * *"
   workflow_dispatch:
 
 permissions:
