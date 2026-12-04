@@ -13,8 +13,9 @@ import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOS_FILE = ROOT / "repos.json"
@@ -82,6 +83,15 @@ def load_database() -> dict:
 
 
 def update_repository(database: dict, repository: str, collected_at: datetime) -> None:
+    request = urllib.request.Request(
+        f"{API_ROOT}/repos/{urllib.parse.quote(repository, safe='/')}",
+        headers={"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json",
+                 "X-GitHub-Api-Version": API_VERSION, "User-Agent": "raushan2015-traffic-collector"},
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        metadata = json.load(response)
+    if metadata.get("private") is not False or metadata.get("visibility") != "public":
+        raise GitHubApiError(f"Not a public repository: {repository}")
     views = api_get(repository, "views")
     clones = api_get(repository, "clones")
     referrers = api_get(repository, "popular/referrers")
@@ -200,6 +210,8 @@ def render_readme_section(repositories: list[str], database: dict, collected_at:
 
 Aggregated traffic for my public repositories, collected automatically from GitHub's official Traffic API.
 
+![Daily public repository traffic analytics](assets/traffic-dashboard.svg)
+
 | Monitoring summary | Value |
 |---|---:|
 | Public repositories configured | {len(repositories)} |
@@ -219,6 +231,59 @@ Aggregated traffic for my public repositories, collected automatically from GitH
 **Data and implementation:** [Historical traffic JSON](data/github-traffic.json) · [Collector source](scripts/collect_github_traffic.py) · [Setup instructions](docs/github-traffic.md)
 """
     return body.strip()
+
+
+
+def render_dashboard(repositories: list[str], database: dict, collected_at: datetime) -> str:
+    """Render a dependency-free, terminal-style SVG using saved public data."""
+    records = database["repositories"]
+    days = [(collected_at.date() - timedelta(days=i)).isoformat() for i in range(30, 0, -1)]
+    def daily(day, metric):
+        samples = [records.get(repo, {}).get("daily", {}).get(day, {}).get(metric)
+                   for repo in repositories]
+        known = [s for s in samples if s is not None]
+        return sum(int(s["count"]) for s in known) if known else None
+    views = [daily(d, "views") for d in days]
+    clones = [daily(d, "clones") for d in days]
+    scale = max([1] + [v for v in views + clones if v is not None])
+    totals = [tracked_totals(records.get(repo, {})) for repo in repositories]
+    height = 370 + 26 * len(repositories)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="985" height="{height}" viewBox="0 0 985 {height}">',
+           '<rect width="985" height="100%" rx="15" fill="#161b22"/>',
+           '<g font-family="Consolas, Menlo, monospace" fill="#c9d1d9">']
+    def text(x, y, value, size=14, color="#c9d1d9"):
+        out.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>')
+    text(28, 34, "raushan@github:~$ traffic --last 30d", 20, "#ffa657")
+    text(28, 62, f"Tracked views: {sum(t[0] for t in totals):,}   |   Tracked clones: {sum(t[1] for t in totals):,}", 17, "#a5d6ff")
+    text(28, 87, f"Public repositories: {len(repositories)}   |   Updated {collected_at:%Y-%m-%d %H:%M} UTC")
+    text(28, 114, "Daily events (UTC, last 30 completed days)", 15)
+    text(690, 114, "Views", 14, "#a5d6ff")
+    text(780, 114, "Clones", 14, "#ffa657")
+    for k in range(5):
+        y = 250 - k * 28
+        out.append(f'<path d="M 70 {y} H 950" stroke="#30363d"/>')
+        text(12, y + 4, f"{scale*k/4:.0f}", 11)
+    for i, (v, c) in enumerate(zip(views, clones)):
+        x = 76 + i * 29
+        for offset, value, color in [(0, v, "#a5d6ff"), (12, c, "#ffa657")]:
+            if value is None:
+                out.append(f'<path d="M {x+offset} 250 h 9" stroke="#616e7f" stroke-dasharray="2 2"/>')
+            else:
+                h = 112 * value / scale
+                out.append(f'<rect x="{x+offset}" y="{250-h:.2f}" width="10" height="{h:.2f}" rx="2" fill="{color}"><title>{days[i]}: {value}</title></rect>')
+        if i % 5 == 0 or i == 29:
+            text(x, 270, days[i][5:], 10)
+    text(28, 292, "Dashed marks = missing samples; daily totals may have partial repository coverage.", 12, "#8b949e")
+    text(28, 322, "REPOSITORY", 14, "#ffa657")
+    text(475, 322, "TRACKED VIEWS", 14, "#ffa657")
+    text(690, 322, "TRACKED CLONES", 14, "#ffa657")
+    for i, (repo, total) in enumerate(sorted(zip(repositories, totals), key=lambda pair: pair[1][0], reverse=True)):
+        y = 348 + 26*i
+        text(28, y, repo.split("/", 1)[-1])
+        text(475, y, f"{total[0]:,}" if total[2] != "pending" else "Pending", 14, "#a5d6ff")
+        text(690, y, f"{total[1]:,}" if total[2] != "pending" else "Pending", 14, "#ffa657")
+    out.append("</g></svg>")
+    return "\n".join(out) + "\n"
 
 
 def update_readme(section: str) -> None:
@@ -284,13 +349,14 @@ def main() -> int:
             failures.append(str(error))
             print(f"  WARNING: {error}", file=sys.stderr)
 
-    if successful == 0:
-        print("ERROR: No repository traffic was collected; no files were updated.", file=sys.stderr)
+    if failures or successful == 0:
+        print("ERROR: Collection incomplete; no files were updated. Check repository visibility and token access.", file=sys.stderr)
         return 1
 
     database["last_collected_at"] = collected_at.isoformat()
     database["repositories_configured"] = repositories
     atomic_write_json(DATA_FILE, database)
+    (ROOT / "assets" / "traffic-dashboard.svg").write_text(render_dashboard(repositories, database, collected_at), encoding="utf-8")
     update_readme(render_readme_section(repositories, database, collected_at))
 
     print(f"\nCollected {successful}/{len(repositories)} repositories.")
