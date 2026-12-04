@@ -1,7 +1,7 @@
 <a href="https://www.raushan7.com.np">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushan2015/raushan2015/main/dark_mode.svg?v=53101c2e6892a3ab">
-    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds TECHSHAN and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/main/light_mode.svg?v=6222b088b09989fe">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushan2015/raushan2015/main/dark_mode.svg?v=3340ce9cb7f83571">
+    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds TECHSHAN and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/main/light_mode.svg?v=3b1b96e2e4cb1d09">
   </picture>
 </a>
 
@@ -48,7 +48,7 @@ Aggregated traffic for my public repositories, collected automatically from GitH
 | 14-day view events (updated repositories) | 25 |
 | 14-day clone events (updated repositories) | 385 |
 | Tracking began | 2026-11-19 |
-| Last successful collection run | 2026-12-04 07:20 UTC |
+| Last successful collection run | 2026-12-04 08:31 UTC |
 
 | Public repository | Tracked views | Tracked clones | Latest 14-day views (unique) | Latest 14-day clones (unique) | Sampled (UTC) |
 |---|---:|---:|---:|---:|---:|
