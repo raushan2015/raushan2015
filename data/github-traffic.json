@@ -1,0 +1,1882 @@
+{
+  "schema_version": 1,
+  "source": "GitHub REST API repository traffic endpoints",
+  "repositories": {
+    "raushan2015/raushan2015": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 5,
+            "uniques": 5
+          },
+          "referrers": [],
+          "popular_paths": []
+        }
+      }
+    },
+    "raushan2015/FounderOS-DEMO": {
+      "daily": {
+        "2026-11-19": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 7,
+            "uniques": 1
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 6,
+            "uniques": 4
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 17,
+            "uniques": 6
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 1,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/FounderOS-DEMO",
+              "title": "Overview",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/FounderOS-DEMO/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/techshan": {
+      "daily": {
+        "2026-11-19": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          },
+          "referrers": [],
+          "popular_paths": []
+        }
+      }
+    },
+    "raushan2015/Pocket-Diary": {
+      "daily": {
+        "2026-11-19": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 1
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 2
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 1,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 2
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 122,
+            "uniques": 16
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 31,
+            "uniques": 15
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 4,
+            "uniques": 4
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 3,
+            "uniques": 2
+          },
+          "clones": {
+            "count": 166,
+            "uniques": 39
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 3,
+              "uniques": 2
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/Pocket-Diary",
+              "title": "Overview",
+              "count": 3,
+              "uniques": 2
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/rea": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          },
+          "referrers": [],
+          "popular_paths": []
+        }
+      }
+    },
+    "raushan2015/mactahoe-ubuntu": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 4,
+            "uniques": 4
+          },
+          "referrers": [],
+          "popular_paths": []
+        }
+      }
+    },
+    "raushan2015/techshan-home": {
+      "daily": {
+        "2026-11-19": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 1,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 21,
+            "uniques": 8
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 12,
+            "uniques": 7
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 1,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 43,
+            "uniques": 25
+          },
+          "referrers": [],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/techshan-home/tree/main/docs/screenshots",
+              "title": "/tree/main/docs/screenshots",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/freevideo": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 2
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 3,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 2
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 42,
+            "uniques": 6
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 3,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 53,
+            "uniques": 15
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 2,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/freevideo",
+              "title": "Overview",
+              "count": 2,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/freevideo/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/phonebox": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 3,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 26,
+            "uniques": 5
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 3,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 32,
+            "uniques": 11
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 2,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/phonebox",
+              "title": "Overview",
+              "count": 2,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/phonebox/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/dualboot-switch": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 13,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 40,
+            "uniques": 25
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 9,
+            "uniques": 6
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 3
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 13,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 57,
+            "uniques": 39
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 5,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/dual-boot",
+              "title": "Overview",
+              "count": 9,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/dual-boot/issues/templates/edit",
+              "title": "/issues/templates/edit",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/dual-boot/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
+        }
+      }
+    },
+    "raushan2015/ai-engineering-from-scratch": {
+      "daily": {
+        "2026-11-20": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-21": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-22": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-23": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-24": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-25": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-28": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-29": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-11-30": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 3,
+            "uniques": 2
+          }
+        },
+        "2026-12-01": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-02": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-03": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        }
+      },
+      "snapshots": {
+        "2026-12-04": {
+          "collected_at": "2026-12-04T07:12:22.414176+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 5,
+            "uniques": 4
+          },
+          "referrers": [],
+          "popular_paths": []
+        }
+      }
+    }
+  },
+  "last_collected_at": "2026-12-04T07:12:22.414176+00:00",
+  "repositories_configured": [
+    "raushan2015/raushan2015",
+    "raushan2015/FounderOS-DEMO",
+    "raushan2015/techshan",
+    "raushan2015/Pocket-Diary",
+    "raushan2015/rea",
+    "raushan2015/mactahoe-ubuntu",
+    "raushan2015/techshan-home",
+    "raushan2015/freevideo",
+    "raushan2015/phonebox",
+    "raushan2015/dualboot-switch",
+    "raushan2015/ai-engineering-from-scratch"
+  ]
+}

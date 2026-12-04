@@ -37,9 +37,36 @@ A multi-tenant ERP and inventory system for retail and wholesale businesses: dou
 
 ## Public GitHub repository traffic
 
-The GitHub Stats card above will display actual views and clone events for the 12 configured public repositories after the first successful daily collection. No traffic numbers have been collected yet.
+Aggregated traffic for my public repositories, collected automatically from GitHub's official Traffic API.
 
-The 14-day figures are rolling GitHub API counts; tracked totals are accumulated daily events, not lifetime unique people. [Setup and methodology](docs/github-traffic.md).
+| Monitoring summary | Value |
+|---|---:|
+| Public repositories verified | 11 |
+| Repositories updated this run | 11/11 |
+| Tracked view events | **25** |
+| Tracked clone events | **385** |
+| 14-day view events (updated repositories) | 25 |
+| 14-day clone events (updated repositories) | 385 |
+| Tracking began | 2026-11-19 |
+| Last successful collection run | 2026-12-04 07:12 UTC |
+
+| Public repository | Tracked views | Tracked clones | Latest 14-day views (unique) | Latest 14-day clones (unique) | Sampled (UTC) |
+|---|---:|---:|---:|---:|---:|
+| [raushan2015](https://github.com/raushan2015/raushan2015) | 0 | 5 | 0 (0) | 5 (5) | 2026-12-04 |
+| [FounderOS-DEMO](https://github.com/raushan2015/FounderOS-DEMO) | 2 | 17 | 2 (1) | 17 (6) | 2026-12-04 |
+| [techshan](https://github.com/raushan2015/techshan) | 0 | 2 | 0 (0) | 2 (2) | 2026-12-04 |
+| [Pocket-Diary](https://github.com/raushan2015/Pocket-Diary) | 3 | 166 | 3 (2) | 166 (39) | 2026-12-04 |
+| [rea](https://github.com/raushan2015/rea) | 0 | 1 | 0 (0) | 1 (1) | 2026-12-04 |
+| [mactahoe-ubuntu](https://github.com/raushan2015/mactahoe-ubuntu) | 0 | 4 | 0 (0) | 4 (4) | 2026-12-04 |
+| [techshan-home](https://github.com/raushan2015/techshan-home) | 1 | 43 | 1 (1) | 43 (25) | 2026-12-04 |
+| [freevideo](https://github.com/raushan2015/freevideo) | 3 | 53 | 3 (1) | 53 (15) | 2026-12-04 |
+| [phonebox](https://github.com/raushan2015/phonebox) | 3 | 32 | 3 (1) | 32 (11) | 2026-12-04 |
+| [dualboot-switch](https://github.com/raushan2015/dualboot-switch) | 13 | 57 | 13 (1) | 57 (39) | 2026-12-04 |
+| [ai-engineering-from-scratch](https://github.com/raushan2015/ai-engineering-from-scratch) | 0 | 5 | 0 (0) | 5 (4) | 2026-12-04 |
+
+*Tracked totals are sums of saved daily events since monitoring began; they are not GitHub lifetime totals. The latest 14-day columns show GitHub's rolling window at the most recent successful collection for each repository. Summary 14-day totals and card totals include only repositories refreshed in this run; stale rows retain their previous sample dates. Unique counts are repository/window-level figures and must not be added across days or repositories to infer distinct people.*
+
+**Data and implementation:** [Historical traffic JSON](data/github-traffic.json) · [Collector source](scripts/collect_github_traffic.py) · [Setup instructions](docs/github-traffic.md)
 
 <!-- GITHUB_TRAFFIC_END -->
 
