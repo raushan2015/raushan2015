@@ -12,7 +12,7 @@ public repositories listed in [repos.json](../repos.json).
 
 The collector stores daily observations in
 [data/github-traffic.json](../data/github-traffic.json) and updates the
-traffic section in the profile [README.md](../README.md), plus both existing terminal-style SVG cards. The card shows 14-day views/clones for repositories updated in the latest run, tracked cumulative view/clone events, coverage and the UTC sample date. The pre-existing repos, stars, commits and followers values are preserved during traffic-only refreshes. Visibility is checked before querying any traffic endpoint; historical data previously published in Git history cannot be made private retroactively.
+traffic section in the profile [README.md](../README.md), plus both existing terminal-style SVG cards. The card shows 14-day views/clones for repositories updated in the latest run, tracked cumulative view/clone events, coverage and the UTC sample date. The daily server run also fetches the repository, star, commit and follower counts from GitHub and publishes them in both cards. The optional manual Actions run refreshes traffic and keeps the most recent server-published profile counts. Visibility is checked before querying any traffic endpoint; historical data previously published in Git history cannot be made private retroactively.
 
 ## Daily run on the server
 
