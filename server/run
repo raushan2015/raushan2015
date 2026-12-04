@@ -27,11 +27,18 @@ cd "$workdir/repo"
 rm -rf -- scripts
 mkdir scripts
 install -m 0600 /usr/local/lib/raushan2015-traffic/{collect_github_traffic,build_card}.py scripts/
+install -m 0600 /usr/local/lib/raushan2015-traffic/pin_profile_cards.sh scripts/
 TRAFFIC_TOKEN="$(gh auth token --hostname github.com)" python3 -I scripts/collect_github_traffic.py
 python3 -I scripts/build_card.py
 git add -- data/github-traffic.json README.md dark_mode.svg light_mode.svg
 if git diff --cached --quiet; then
     exit 0
 fi
-git -c user.name=raushan2015 -c user.email=29309477+raushan2015@users.noreply.github.com commit "${commit_message[@]}"
+git config user.name raushan2015
+git config user.email 29309477+raushan2015@users.noreply.github.com
+git commit "${commit_message[@]}"
+# Pin both image URLs to the commit containing the rendered cards.
+bash scripts/pin_profile_cards.sh
+git add -- README.md
+git commit -m "Point the profile to the published cards"
 git push origin HEAD:main

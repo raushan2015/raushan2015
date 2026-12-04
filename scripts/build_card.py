@@ -4,14 +4,14 @@
 Run it from anywhere after `gh auth login`:  python3 scripts/build_card.py
 The GitHub numbers are read live; everything else is the INFO list below.
 """
-import hashlib
 import json
-import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from datetime import date
 from html import escape
+from itertools import groupby
+from operator import itemgetter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -156,9 +156,15 @@ def line(entry):
 def build(theme, s):
     c = THEMES[theme]
     art = (ROOT / "assets" / f"ascii-{theme}.txt").read_text().rstrip("\n").split("\n")
+    inks = (ROOT / "assets" / "portrait-inks.txt").read_text().splitlines()
+    portrait_colors = (
+        {"s": "#ffd2ae", "w": "#e4aa8b", "b": "#a5bcff"}
+        if theme == "dark" else {"s": "#633d35", "w": "#3f2827", "b": "#263c72"}
+    )
     entries = info(s)
-    height = max(len(art) * 15 + 40, len(entries) * 20 + 40)
-    art_y = (height - len(art) * 15) // 2 + 11
+    art_line_height = 6
+    height = max(len(art) * art_line_height + 40, len(entries) * 20 + 40)
+    art_y = (height - len(art) * art_line_height) // 2 + 5
     info_y = (height - len(entries) * 20) // 2 + 15
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Menlo,\'DejaVu Sans Mono\',\'Liberation Mono\',monospace" width="985px" height="{height}px" viewBox="0 0 985 {height}">',
@@ -167,9 +173,15 @@ def build(theme, s):
         "text, tspan {white-space: pre;}",
         "</style>",
         f'<rect width="985" height="{height}" fill="{c["bg"]}" rx="15"/>',
-        f'<text x="15" y="{art_y}" fill="{c["text"]}" font-size="13px" xml:space="preserve">',
+        f'<text x="15" y="{art_y}" fill="{c["text"]}" font-family="DejaVu Sans Mono,monospace" font-size="6px" xml:space="preserve">',
     ]
-    out += [f'<tspan x="15" y="{art_y + i * 15}">{escape(a)}</tspan>' for i, a in enumerate(art)]
+    for i, (glyphs, tones) in enumerate(zip(art, inks, strict=True)):
+        runs = []
+        for ink, cells in groupby(zip(glyphs, tones.ljust(len(glyphs))), key=itemgetter(1)):
+            text = escape("".join(char for char, _ in cells))
+            color = portrait_colors.get(ink)
+            runs.append(f'<tspan fill="{color}">{text}</tspan>' if color else text)
+        out.append(f'<tspan x="15" y="{art_y + i * art_line_height}">{"".join(runs)}</tspan>')
     out += ["</text>", f'<text x="440" y="{info_y}" fill="{c["text"]}" font-size="15px" xml:space="preserve">']
     out += [f'<tspan x="440" y="{info_y + i * 20}">{line(e)}</tspan>' for i, e in enumerate(entries) if e]
     out += ["</text>", "</svg>"]
@@ -178,17 +190,6 @@ def build(theme, s):
 
 if __name__ == "__main__":
     numbers = existing_stats() if "--traffic-only" in sys.argv else stats()
-    readme_path = ROOT / "README.md"
-    readme = readme_path.read_text()
     for name in THEMES:
         build(name, numbers)
-        filename = f"{name}_mode.svg"
-        version = hashlib.sha256((ROOT / filename).read_bytes()).hexdigest()[:16]
-        base = f"https://raw.githubusercontent.com/{USER}/{USER}/main/"
-        attribute = "srcset" if name == "dark" else "src"
-        pattern = rf'{attribute}="(?:{re.escape(base)})?{re.escape(filename)}(?:\?v=[0-9a-f]+)?"'
-        readme, count = re.subn(pattern, f'{attribute}="{base}{filename}?v={version}"', readme)
-        if count != 1:
-            raise RuntimeError(f"Expected one README image reference for {filename}, found {count}")
-    readme_path.write_text(readme)
     print("built dark_mode.svg and light_mode.svg:", numbers)
