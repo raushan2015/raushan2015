@@ -4,7 +4,9 @@
 Run it from anywhere after `gh auth login`:  python3 scripts/build_card.py
 The GitHub numbers are read live; everything else is the INFO list below.
 """
+import hashlib
 import json
+import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -176,6 +178,17 @@ def build(theme, s):
 
 if __name__ == "__main__":
     numbers = existing_stats() if "--traffic-only" in sys.argv else stats()
+    readme_path = ROOT / "README.md"
+    readme = readme_path.read_text()
     for name in THEMES:
         build(name, numbers)
+        filename = f"{name}_mode.svg"
+        version = hashlib.sha256((ROOT / filename).read_bytes()).hexdigest()[:16]
+        base = f"https://raw.githubusercontent.com/{USER}/{USER}/main/"
+        attribute = "srcset" if name == "dark" else "src"
+        pattern = rf'{attribute}="(?:{re.escape(base)})?{re.escape(filename)}(?:\?v=[0-9a-f]+)?"'
+        readme, count = re.subn(pattern, f'{attribute}="{base}{filename}?v={version}"', readme)
+        if count != 1:
+            raise RuntimeError(f"Expected one README image reference for {filename}, found {count}")
+    readme_path.write_text(readme)
     print("built dark_mode.svg and light_mode.svg:", numbers)
