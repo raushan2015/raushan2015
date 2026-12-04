@@ -5,6 +5,14 @@
   </picture>
 </a>
 
+<!-- GITHUB_TRAFFIC_START -->
+
+## Public GitHub repository traffic
+
+Daily views, clones and repository analytics will appear here after the first successful collection. No traffic has been collected yet.
+
+<!-- GITHUB_TRAFFIC_END -->
+
 ## Projects
 
 ### 🖥️ [TECHSHAN](https://techshan.app) · server management software
