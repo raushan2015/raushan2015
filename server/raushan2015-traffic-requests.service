@@ -1,0 +1,16 @@
+[Unit]
+Description=Process a manual GitHub profile refresh request
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/raushan2015-traffic/run --requested
+Environment=HOME=/root GIT_TERMINAL_PROMPT=0 GH_PROMPT_DISABLED=1
+TimeoutStartSec=15min
+UMask=0077
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+NoNewPrivileges=true
+CapabilityBoundingSet=

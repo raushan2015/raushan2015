@@ -12,7 +12,7 @@ public repositories listed in [repos.json](../repos.json).
 
 The collector stores daily observations in
 [data/github-traffic.json](../data/github-traffic.json) and updates the
-traffic section in the profile [README.md](../README.md), plus both existing terminal-style SVG cards. The card shows 14-day views/clones for repositories updated in the latest run, tracked cumulative view/clone events, coverage and the UTC sample date. The daily server run also fetches the repository, star, commit and follower counts from GitHub and publishes them in both cards. The optional manual Actions run refreshes traffic and keeps the most recent server-published profile counts. Visibility is checked before querying any traffic endpoint; historical data previously published in Git history cannot be made private retroactively.
+traffic section in the profile [README.md](../README.md), plus both existing terminal-style SVG cards. The card shows 14-day views/clones for repositories updated in the latest run, tracked cumulative view/clone events, coverage and the UTC sample date. The daily server run also fetches the repository, star, commit and follower counts from GitHub and publishes them in both cards. Visibility is checked before querying any traffic endpoint; historical data previously published in Git history cannot be made private retroactively.
 
 ## Daily run on the server
 
@@ -28,28 +28,16 @@ Use `journalctl -u raushan2015-traffic.service` for logs and
 The service uses copies of the collector and card scripts installed in
 `/usr/local/lib/raushan2015-traffic/`. Refresh those copies after editing the scripts.
 
-## Optional manual run on GitHub Actions
+## Manual refresh from GitHub
 
-Create a fine-grained personal access token owned by `raushan2015`:
+Open **Actions → Collect GitHub Traffic → Run workflow** and select `main`.
+The server checks for in-progress dispatches every two minutes, runs the same
+full refresh as the daily timer, and links the published commit to the run ID
+and attempt. The workflow checks for that commit and links it in the run summary.
+Both triggers use the GitHub login on the server.
 
-1. Open https://github.com/settings/personal-access-tokens/new.
-2. Choose the `raushan2015` resource owner.
-3. Select only the public repositories listed in `repos.json`.
-4. Grant **Repository permissions → Administration → Read-only**.
-5. Create the token.
-6. In this profile repository, open **Settings → Secrets and variables → Actions**.
-7. Add a repository secret named `TRAFFIC_TOKEN` containing the token value.
-
-The token is used only by the collector to read traffic endpoints. It is not
-written to the repository or exposed to the public. The workflow's built-in
-`GITHUB_TOKEN` has `contents: write` permission to commit the generated
-history and updated README.
-
-After setting the secret:
-
-1. Open the repository's **Actions** tab.
-2. Select **Collect GitHub Traffic**.
-3. Choose **Run workflow**.
+The server runs the installed copy of [the refresh script](../server/run).
+Its [systemd units](../server/) manage the daily schedule and manual requests.
 
 ## Important limitations
 

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: github-traffic-collector
@@ -14,33 +14,25 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-
     steps:
-      - name: Check out profile repository
-        uses: actions/checkout@v7
-
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-
-      - name: Collect public repository traffic
+      - name: Wait for the server to collect and publish fresh profile stats
         env:
-          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
-        run: python scripts/collect_github_traffic.py
-
-      - name: Refresh dark and light terminal cards
-        run: python scripts/build_card.py --traffic-only
-
-      - name: Commit updated traffic history and profile
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/github-traffic.json README.md dark_mode.svg light_mode.svg
-
-          if git diff --cached --quiet; then
-            echo "No traffic changes to commit."
-          else
-            git commit -m "chore: update GitHub traffic analytics"
-            git push
+          if [[ "$GITHUB_REF" != refs/heads/main ]]; then
+            echo "::error::Select the main branch to refresh the published profile."
+            exit 1
           fi
+          marker="GitHub-Actions-Run: $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+          for attempt in {1..40}; do
+            commit=$(gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&path=data/github-traffic.json&per_page=20" |
+              jq -r --arg marker "$marker" 'first(.[] | select(.commit.message | endswith($marker)) | .html_url) // empty')
+            if [[ -n "$commit" ]]; then
+              echo "Server published the [updated profile and traffic history]($commit)." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::error::The server did not publish a collection for this run in time."
+          exit 1

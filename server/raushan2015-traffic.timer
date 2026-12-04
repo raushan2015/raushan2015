@@ -1,0 +1,10 @@
+[Unit]
+Description=Collect GitHub repository traffic at 13:20 Japan time
+
+[Timer]
+OnCalendar=*-*-* 13:20:00 Asia/Tokyo
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

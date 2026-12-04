@@ -1,0 +1,20 @@
+[Unit]
+Description=Collect and publish public repository traffic for raushan2015
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=1h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/raushan2015-traffic/run
+Environment=HOME=/root GIT_TERMINAL_PROMPT=0 GH_PROMPT_DISABLED=1
+TimeoutStartSec=15min
+Restart=on-failure
+RestartSec=3min
+UMask=0077
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+NoNewPrivileges=true
+CapabilityBoundingSet=
