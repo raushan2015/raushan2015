@@ -6,6 +6,8 @@ The GitHub numbers are read live; everything else is the INFO list below.
 """
 import json
 import subprocess
+import sys
+import xml.etree.ElementTree as ET
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -36,6 +38,61 @@ def stats():
         followers=user["followers"]["totalCount"],
         commits=commits,
     )
+
+
+def traffic_rows():
+    """Use only published, public-repository observations; never invent zeroes."""
+    path = ROOT / "data" / "github-traffic.json"
+    configured = json.loads((ROOT / "repos.json").read_text())
+    data = json.loads(path.read_text()) if path.exists() else {}
+    records = data.get("repositories", {})
+    stamp = data.get("last_collected_at")
+    active = data.get("repositories_configured", configured)
+    fresh = []
+    tracked_views = tracked_clones = 0
+    for name in active:
+        record = records.get(name, {})
+        snapshots = record.get("snapshots", {})
+        latest = snapshots[max(snapshots)] if snapshots else {}
+        if stamp and latest.get("collected_at") == stamp:
+            fresh.append(latest)
+        for day in record.get("daily", {}).values():
+            tracked_views += day.get("views", {}).get("count", 0)
+            tracked_clones += day.get("clones", {}).get("count", 0)
+    coverage = f"{len(fresh)}/{len(configured)} updated"
+    if fresh:
+        views = sum(x["views"]["count"] for x in fresh)
+        clones = sum(x["clones"]["count"] for x in fresh)
+        latest = stamp[:10] + " UTC"
+        rolling = ("pair", "Views.14d", f"{views:,}", "Clones.14d", f"{clones:,}")
+        tracked = ("pair", "Views.tracked", f"{tracked_views:,}", "Clones.tracked", f"{tracked_clones:,}")
+    else:
+        latest = "Awaiting collection"
+        rolling = ("pair", "Views.14d", "Pending", "Clones.14d", "Pending")
+        tracked = ("pair", "Views.tracked", "Pending", "Clones.tracked", "Pending")
+    return [
+        ("row", "Traffic.Public", coverage),
+        rolling,
+        tracked,
+        ("row", "Traffic.Sampled", latest),
+    ]
+
+
+def existing_stats():
+    """Keep the existing profile stats when refreshing only the traffic card."""
+    root = ET.parse(ROOT / "dark_mode.svg").getroot()
+    result = {}
+    labels = {"Repos": "repos", "Stars": "stars", "Commits": "commits", "Followers": "followers"}
+    key = None
+    for item in root.iter("{http://www.w3.org/2000/svg}tspan"):
+        if item.get("class") == "key":
+            key = labels.get(item.text)
+        elif item.get("class") == "value" and key:
+            result[key] = int(item.text.replace(",", ""))
+            key = None
+    if result.keys() != set(labels.values()):
+        raise RuntimeError("Could not read existing GitHub Stats from dark_mode.svg")
+    return result
 
 
 def info(s):
@@ -70,6 +127,7 @@ def info(s):
         ("title", "GitHub Stats"),
         ("pair", "Repos", f"{s['repos']}", "Stars", f"{s['stars']}"),
         ("pair", "Commits", f"{s['commits']:,}", "Followers", f"{s['followers']}"),
+        *traffic_rows(),
     ]
 
 
@@ -117,7 +175,7 @@ def build(theme, s):
 
 
 if __name__ == "__main__":
-    numbers = stats()
+    numbers = existing_stats() if "--traffic-only" in sys.argv else stats()
     for name in THEMES:
         build(name, numbers)
     print("built dark_mode.svg and light_mode.svg:", numbers)

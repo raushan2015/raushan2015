@@ -31,9 +31,11 @@ class GitHubApiError(RuntimeError):
     pass
 
 
-def api_get(repository: str, endpoint: str) -> dict | list:
+def api_get(repository: str, endpoint: str = "") -> dict | list:
     encoded_repo = urllib.parse.quote(repository, safe="/")
-    url = f"{API_ROOT}/repos/{encoded_repo}/traffic/{endpoint}"
+    url = f"{API_ROOT}/repos/{encoded_repo}"
+    if endpoint:
+        url += f"/traffic/{endpoint}"
     request = urllib.request.Request(
         url,
         headers={
@@ -159,6 +161,7 @@ def render_readme_section(repositories: list[str], database: dict, collected_at:
     total_tracked_clones = 0
     total_14d_views = 0
     total_14d_clones = 0
+    fresh_count = 0
     earliest_dates = []
 
     for repository in repositories:
@@ -176,8 +179,10 @@ def render_readme_section(repositories: list[str], database: dict, collected_at:
             view_uniques = int(snapshot["views"]["uniques"])
             clone_count = int(snapshot["clones"]["count"])
             clone_uniques = int(snapshot["clones"]["uniques"])
-            total_14d_views += view_count
-            total_14d_clones += clone_count
+            if snapshot.get("collected_at") == collected_at.isoformat():
+                total_14d_views += view_count
+                total_14d_clones += clone_count
+                fresh_count += 1
             views_cell = f"{number(view_count)} ({number(view_uniques)})"
             clones_cell = f"{number(clone_count)} ({number(clone_uniques)})"
             sample_cell = snapshot_date
@@ -187,9 +192,11 @@ def render_readme_section(repositories: list[str], database: dict, collected_at:
             sample_cell = "—"
 
         short_name = repository.split("/", 1)[-1]
+        tracked_views_cell = number(tracked_views) if tracked_since != "pending" else "Pending"
+        tracked_clones_cell = number(tracked_clones) if tracked_since != "pending" else "Pending"
         rows.append(
             f"| [{short_name}](https://github.com/{repository}) "
-            f"| {number(tracked_views)} | {number(tracked_clones)} "
+            f"| {tracked_views_cell} | {tracked_clones_cell} "
             f"| {views_cell} | {clones_cell} | {sample_cell} |"
         )
 
@@ -202,11 +209,12 @@ Aggregated traffic for my public repositories, collected automatically from GitH
 
 | Monitoring summary | Value |
 |---|---:|
-| Public repositories configured | {len(repositories)} |
+| Public repositories verified | {len(repositories)} |
+| Repositories updated this run | {fresh_count}/{len(repositories)} |
 | Tracked view events | **{number(total_tracked_views)}** |
 | Tracked clone events | **{number(total_tracked_clones)}** |
-| Latest 14-day view events across repositories | {number(total_14d_views)} |
-| Latest 14-day clone events across repositories | {number(total_14d_clones)} |
+| 14-day view events (updated repositories) | {number(total_14d_views)} |
+| 14-day clone events (updated repositories) | {number(total_14d_clones)} |
 | Tracking began | {tracked_since} |
 | Last successful collection run | {collected_at.strftime("%Y-%m-%d %H:%M UTC")} |
 
@@ -214,7 +222,7 @@ Aggregated traffic for my public repositories, collected automatically from GitH
 |---|---:|---:|---:|---:|---:|
 {table}
 
-*Tracked totals are sums of saved daily events since monitoring began; they are not GitHub lifetime totals. The latest 14-day columns show GitHub's rolling window at the most recent successful collection for each repository. Unique counts are repository/window-level figures and must not be added across days or repositories to infer distinct people.*
+*Tracked totals are sums of saved daily events since monitoring began; they are not GitHub lifetime totals. The latest 14-day columns show GitHub's rolling window at the most recent successful collection for each repository. Summary 14-day totals and card totals include only repositories refreshed in this run; stale rows retain their previous sample dates. Unique counts are repository/window-level figures and must not be added across days or repositories to infer distinct people.*
 
 **Data and implementation:** [Historical traffic JSON](data/github-traffic.json) · [Collector source](scripts/collect_github_traffic.py) · [Setup instructions](docs/github-traffic.md)
 """
@@ -262,8 +270,28 @@ def main() -> int:
         print("ERROR: repos.json must contain a non-empty JSON array.", file=sys.stderr)
         return 1
 
+    if len(set(repositories)) != len(repositories) or any(
+        not isinstance(repo, str) or not repo.startswith("raushan2015/")
+        for repo in repositories
+    ):
+        raise RuntimeError("Expected unique raushan2015 repository names")
+
+    # Fail closed if visibility cannot be verified; never fetch private traffic.
+    public_repositories = []
+    for repository in repositories:
+        metadata = api_get(repository)
+        if metadata.get("private") is False and metadata.get("visibility") == "public":
+            public_repositories.append(repository)
+        else:
+            print(f"Skipping non-public repository: {repository}", file=sys.stderr)
+    repositories = public_repositories
+
     collected_at = datetime.now(timezone.utc)
     database = load_database()
+    database["repositories"] = {
+        name: record for name, record in database["repositories"].items()
+        if name in repositories
+    }
     successful = 0
     failures = []
 

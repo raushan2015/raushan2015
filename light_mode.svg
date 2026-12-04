@@ -1,44 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" width="985px" height="620px" viewBox="0 0 985 620">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" width="985px" height="700px" viewBox="0 0 985 700">
 <style>
 .key {fill: #953800;} .value {fill: #0a3069;} .dots {fill: #c2cfde;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="985" height="620" fill="#f6f8fa" rx="15"/>
-<text x="15" y="66" fill="#24292f" font-size="13px" xml:space="preserve">
-<tspan x="15" y="66"></tspan>
-<tspan x="15" y="81"></tspan>
-<tspan x="15" y="96">                   HMM#MMMMMMM#HHH</tspan>
-<tspan x="15" y="111">                M##M@@@@@@@@@MH8##HMM</tspan>
-<tspan x="15" y="126">               HM8HMM@@@@@MMM@MHMHMMHHM</tspan>
-<tspan x="15" y="141">              HM#8H8M@@@@@@@HHH#88#M88@M</tspan>
-<tspan x="15" y="156">             HM#8HH8HMHs8#8HH###HMMMM8H@H</tspan>
-<tspan x="15" y="171">            #HHHH@H#S*k!|j||jkl**MM#8MM@#</tspan>
-<tspan x="15" y="186">            #HMM@@MSlj|||!!;,,,,|#@#MH@M#</tspan>
-<tspan x="15" y="201">             8MM@@s||!!;;!;;;;,;,8@lsHMM#</tspan>
-<tspan x="15" y="216">             #@M@H!|l*kj|;&#x27;&#x27;:,:``!k;`s@8</tspan>
-<tspan x="15" y="231">             *H@8jj*lkk*S8*!;,!ls**s**@</tspan>
-<tspan x="15" y="246">            l;|H|;|lSlskjk*k:!*Ssljll*8</tspan>
-<tspan x="15" y="261">             :j#!!;!jjl||j*j,!k|kslsj;j</tspan>
-<tspan x="15" y="276">             ,|#k!|;,,,;!lk!;!k|,,;;:;</tspan>
-<tspan x="15" y="291">             l:**j||!;,&#x27;kl|!&#x27;,kj,;;!,k</tspan>
-<tspan x="15" y="306">               *llj|!;:;kl*l|**!,;!|;8</tspan>
-<tspan x="15" y="321">               #|lkj|||j|j||j||j|!|!j</tspan>
-<tspan x="15" y="336">                llkj|jk*Sl|j|lS*k!!j</tspan>
-<tspan x="15" y="351">              kS**ljjjjjklkkklkklks</tspan>
-<tspan x="15" y="366">             !`8sl**lkjj|!||||k*kjj||jj|!k</tspan>
-<tspan x="15" y="381">          *l&#x27;`:,slkl*sslllll*8lj!!;;;;;||,|</tspan>
-<tspan x="15" y="396">  *kj|,:&#x27;`&#x27;`&#x27;::`:lljjkl**l*S@l,l|j;|||!!!;!!*</tspan>
-<tspan x="15" y="411">|``&#x27;```&#x27;:&#x27;::&#x27;&#x27;&#x27;&#x27;`&#x27;|lj!|jkklSs;s:l;l|,,!;:,;!;|</tspan>
-<tspan x="15" y="426">&#x27;:,,,:&#x27;`&#x27;&#x27;&#x27;,:`&#x27;`&#x27;``,kk||jjk**HS!j!l&#x27;*H8Sl,,;;;,*</tspan>
-<tspan x="15" y="441">:,:&#x27;:,:&#x27;::&#x27;&#x27;;&#x27;```&#x27;&#x27;``!llkkkk*@s!*kl!l*kk*j,,!!!&#x27;;S</tspan>
-<tspan x="15" y="456">`&#x27;,,&#x27;&#x27;,&#x27;&#x27;::&#x27;&#x27;:`````&#x27;```jsljkHH,,!jj|!!jjk*k!;;!;,&#x27;;s</tspan>
-<tspan x="15" y="471">&#x27;&#x27;&#x27;:,&#x27;::&#x27;`::&#x27;::``````:!!,;!l8,`;,||!!|;!!!jjj||;,:&#x27;j</tspan>
-<tspan x="15" y="486">:&#x27;&#x27;&#x27;&#x27;:&#x27;::&#x27;`&#x27;&#x27;&#x27;,&#x27;``&#x27;:,lMM*kk*kk##||j|;;!!!;!,;#*|ks#H</tspan>
-<tspan x="15" y="501">&#x27;&#x27;&#x27;&#x27;`&#x27;&#x27;:&#x27;:&#x27;`&#x27;&#x27;&#x27;:&#x27;:,:&#x27;`,sHSs#H@@*`:!!!;,;!!!;`s@M@@M#</tspan>
-<tspan x="15" y="516">&#x27;:&#x27;&#x27;&#x27;``::&#x27;::&#x27;&#x27;&#x27;&#x27;:&#x27;`&#x27;&#x27;&#x27;``kMSkSMM&#x27;&#x27;,:;;!;;;!;;,`k8H*|,</tspan>
-<tspan x="15" y="531">&#x27;&#x27;&#x27;&#x27;:&#x27;``,&#x27;&#x27;::&#x27;&#x27;&#x27;&#x27;::&#x27;&#x27;::&#x27;`;Hs*@S`:,&#x27;,,,;;,!!;;;&#x27;`kk!;</tspan>
-<tspan x="15" y="546">&#x27;&#x27;:&#x27;:&#x27;`&#x27;&#x27;:&#x27;&#x27;&#x27;:&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;::::`l@lM*`:,:&#x27;,,,,:;!;!|!;;slj</tspan>
-<tspan x="15" y="561">&#x27;&#x27;&#x27;&#x27;::`&#x27;&#x27;&#x27;:&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;::::&#x27;:MMk#s`&#x27;::::::::;;,!j;!;;||</tspan>
+<rect width="985" height="700" fill="#f6f8fa" rx="15"/>
+<text x="15" y="106" fill="#24292f" font-size="13px" xml:space="preserve">
+<tspan x="15" y="106"></tspan>
+<tspan x="15" y="121"></tspan>
+<tspan x="15" y="136">                   HMM#MMMMMMM#HHH</tspan>
+<tspan x="15" y="151">                M##M@@@@@@@@@MH8##HMM</tspan>
+<tspan x="15" y="166">               HM8HMM@@@@@MMM@MHMHMMHHM</tspan>
+<tspan x="15" y="181">              HM#8H8M@@@@@@@HHH#88#M88@M</tspan>
+<tspan x="15" y="196">             HM#8HH8HMHs8#8HH###HMMMM8H@H</tspan>
+<tspan x="15" y="211">            #HHHH@H#S*k!|j||jkl**MM#8MM@#</tspan>
+<tspan x="15" y="226">            #HMM@@MSlj|||!!;,,,,|#@#MH@M#</tspan>
+<tspan x="15" y="241">             8MM@@s||!!;;!;;;;,;,8@lsHMM#</tspan>
+<tspan x="15" y="256">             #@M@H!|l*kj|;&#x27;&#x27;:,:``!k;`s@8</tspan>
+<tspan x="15" y="271">             *H@8jj*lkk*S8*!;,!ls**s**@</tspan>
+<tspan x="15" y="286">            l;|H|;|lSlskjk*k:!*Ssljll*8</tspan>
+<tspan x="15" y="301">             :j#!!;!jjl||j*j,!k|kslsj;j</tspan>
+<tspan x="15" y="316">             ,|#k!|;,,,;!lk!;!k|,,;;:;</tspan>
+<tspan x="15" y="331">             l:**j||!;,&#x27;kl|!&#x27;,kj,;;!,k</tspan>
+<tspan x="15" y="346">               *llj|!;:;kl*l|**!,;!|;8</tspan>
+<tspan x="15" y="361">               #|lkj|||j|j||j||j|!|!j</tspan>
+<tspan x="15" y="376">                llkj|jk*Sl|j|lS*k!!j</tspan>
+<tspan x="15" y="391">              kS**ljjjjjklkkklkklks</tspan>
+<tspan x="15" y="406">             !`8sl**lkjj|!||||k*kjj||jj|!k</tspan>
+<tspan x="15" y="421">          *l&#x27;`:,slkl*sslllll*8lj!!;;;;;||,|</tspan>
+<tspan x="15" y="436">  *kj|,:&#x27;`&#x27;`&#x27;::`:lljjkl**l*S@l,l|j;|||!!!;!!*</tspan>
+<tspan x="15" y="451">|``&#x27;```&#x27;:&#x27;::&#x27;&#x27;&#x27;&#x27;`&#x27;|lj!|jkklSs;s:l;l|,,!;:,;!;|</tspan>
+<tspan x="15" y="466">&#x27;:,,,:&#x27;`&#x27;&#x27;&#x27;,:`&#x27;`&#x27;``,kk||jjk**HS!j!l&#x27;*H8Sl,,;;;,*</tspan>
+<tspan x="15" y="481">:,:&#x27;:,:&#x27;::&#x27;&#x27;;&#x27;```&#x27;&#x27;``!llkkkk*@s!*kl!l*kk*j,,!!!&#x27;;S</tspan>
+<tspan x="15" y="496">`&#x27;,,&#x27;&#x27;,&#x27;&#x27;::&#x27;&#x27;:`````&#x27;```jsljkHH,,!jj|!!jjk*k!;;!;,&#x27;;s</tspan>
+<tspan x="15" y="511">&#x27;&#x27;&#x27;:,&#x27;::&#x27;`::&#x27;::``````:!!,;!l8,`;,||!!|;!!!jjj||;,:&#x27;j</tspan>
+<tspan x="15" y="526">:&#x27;&#x27;&#x27;&#x27;:&#x27;::&#x27;`&#x27;&#x27;&#x27;,&#x27;``&#x27;:,lMM*kk*kk##||j|;;!!!;!,;#*|ks#H</tspan>
+<tspan x="15" y="541">&#x27;&#x27;&#x27;&#x27;`&#x27;&#x27;:&#x27;:&#x27;`&#x27;&#x27;&#x27;:&#x27;:,:&#x27;`,sHSs#H@@*`:!!!;,;!!!;`s@M@@M#</tspan>
+<tspan x="15" y="556">&#x27;:&#x27;&#x27;&#x27;``::&#x27;::&#x27;&#x27;&#x27;&#x27;:&#x27;`&#x27;&#x27;&#x27;``kMSkSMM&#x27;&#x27;,:;;!;;;!;;,`k8H*|,</tspan>
+<tspan x="15" y="571">&#x27;&#x27;&#x27;&#x27;:&#x27;``,&#x27;&#x27;::&#x27;&#x27;&#x27;&#x27;::&#x27;&#x27;::&#x27;`;Hs*@S`:,&#x27;,,,;;,!!;;;&#x27;`kk!;</tspan>
+<tspan x="15" y="586">&#x27;&#x27;:&#x27;:&#x27;`&#x27;&#x27;:&#x27;&#x27;&#x27;:&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;::::`l@lM*`:,:&#x27;,,,,:;!;!|!;;slj</tspan>
+<tspan x="15" y="601">&#x27;&#x27;&#x27;&#x27;::`&#x27;&#x27;&#x27;:&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;::::&#x27;:MMk#s`&#x27;::::::::;;,!j;!;;||</tspan>
 </text>
 <text x="440" y="35" fill="#24292f" font-size="15px" xml:space="preserve">
 <tspan x="440" y="35">raushan@chaudhary <tspan class="dots">----------------------------------------</tspan></tspan>
@@ -65,5 +65,9 @@ text, tspan {white-space: pre;}
 <tspan x="440" y="555">GitHub Stats <tspan class="dots">---------------------------------------------</tspan></tspan>
 <tspan x="440" y="575"><tspan class="key">Repos</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">17</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> ................... </tspan><tspan class="value">1</tspan></tspan>
 <tspan x="440" y="595"><tspan class="key">Commits</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">905</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">6</tspan></tspan>
+<tspan x="440" y="615"><tspan class="key">Traffic</tspan>.<tspan class="key">Public</tspan>:<tspan class="dots"> ............................. </tspan><tspan class="value">0/12 updated</tspan></tspan>
+<tspan x="440" y="635"><tspan class="key">Views</tspan>.<tspan class="key">14d</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">Pending</tspan><tspan class="dots"> | </tspan><tspan class="key">Clones</tspan>.<tspan class="key">14d</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">Pending</tspan></tspan>
+<tspan x="440" y="655"><tspan class="key">Views</tspan>.<tspan class="key">tracked</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">Pending</tspan><tspan class="dots"> | </tspan><tspan class="key">Clones</tspan>.<tspan class="key">tracked</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">Pending</tspan></tspan>
+<tspan x="440" y="675"><tspan class="key">Traffic</tspan>.<tspan class="key">Sampled</tspan>:<tspan class="dots"> ..................... </tspan><tspan class="value">Awaiting collection</tspan></tspan>
 </text>
 </svg>

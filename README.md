@@ -33,6 +33,16 @@ A multi-tenant ERP and inventory system for retail and wholesale businesses: dou
 
 🔗 [ims.techshan.app](https://ims.techshan.app)
 
+<!-- GITHUB_TRAFFIC_START -->
+
+## Public GitHub repository traffic
+
+The GitHub Stats card above will display actual views and clone events for the 12 configured public repositories after the first successful daily collection. No traffic numbers have been collected yet.
+
+The 14-day figures are rolling GitHub API counts; tracked totals are accumulated daily events, not lifetime unique people. [Setup and methodology](docs/github-traffic.md).
+
+<!-- GITHUB_TRAFFIC_END -->
+
 ## Home lab
 
 TECHSHAN-IMS runs in production on a home lab I built and look after by myself: Linux, Docker, an Nginx reverse proxy with SSL/TLS, Pi-hole for DNS, VPN for remote access, with automated backups and deployments.
