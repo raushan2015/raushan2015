@@ -1,0 +1,40 @@
+name: Check Repo Trending & Repo of the Day
+
+on:
+  schedule:
+    - cron: '0 3,15 * * *'
+  workflow_dispatch:
+    inputs:
+      repos:
+        description: 'Optional comma-separated repos to check (defaults to servix, Pocket-Diary, repos.json, and all public raushan2015 repos)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: trending-checker
+  cancel-in-progress: false
+
+jobs:
+  check-trending:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check GitHub Trending and Trendshift
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WATCH_REPOS: ${{ github.event.inputs.repos }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/check_trending.py
