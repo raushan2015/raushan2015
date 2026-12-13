@@ -102,8 +102,8 @@ text, tspan {white-space: pre;}
 <tspan x="440" y="255"><tspan class="key">Homelab</tspan>.<tspan class="key">Run</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">Docker, Nginx, Pi-hole, Plex</tspan></tspan>
 <tspan x="440" y="275"><tspan class="key">Homelab</tspan>.<tspan class="key">Network</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">DNS, VPN, Firewall, SSL/TLS</tspan></tspan>
 <tspan x="440" y="315">Projects <tspan class="dots">-------------------------------------------------</tspan></tspan>
-<tspan x="440" y="335"><tspan class="key">TECHSHAN</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">Server management panel with AI</tspan></tspan>
-<tspan x="440" y="355"><tspan class="key">TECHSHAN</tspan>.<tspan class="key">Link</tspan>:<tspan class="dots"> ...................... </tspan><tspan class="value">https://techshan.app</tspan></tspan>
+<tspan x="440" y="335"><tspan class="key">Servix</tspan>:<tspan class="dots"> .................. </tspan><tspan class="value">Server management panel with AI</tspan></tspan>
+<tspan x="440" y="355"><tspan class="key">Servix</tspan>.<tspan class="key">Link</tspan>:<tspan class="dots"> ........................ </tspan><tspan class="value">https://techshan.app</tspan></tspan>
 <tspan x="440" y="375"><tspan class="key">TECHSHAN-IMS</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">Multi-tenant ERP and inventory system</tspan></tspan>
 <tspan x="440" y="395"><tspan class="key">TECHSHAN-IMS</tspan>.<tspan class="key">Link</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">https://ims.techshan.app</tspan></tspan>
 <tspan x="440" y="435">Contact <tspan class="dots">--------------------------------------------------</tspan></tspan>
@@ -113,7 +113,7 @@ text, tspan {white-space: pre;}
 <tspan x="440" y="515"><tspan class="key">Instagram</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">raushan.2015</tspan></tspan>
 <tspan x="440" y="555">GitHub Stats <tspan class="dots">---------------------------------------------</tspan></tspan>
 <tspan x="440" y="575"><tspan class="key">Repos</tspan>:<tspan class="dots"> ................. </tspan><tspan class="value">22</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="dots"> .................. </tspan><tspan class="value">17</tspan></tspan>
-<tspan x="440" y="595"><tspan class="key">Commits</tspan>:<tspan class="dots"> ............ </tspan><tspan class="value">1,168</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">9</tspan></tspan>
+<tspan x="440" y="595"><tspan class="key">Commits</tspan>:<tspan class="dots"> ............ </tspan><tspan class="value">1,172</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">9</tspan></tspan>
 <tspan x="440" y="615"><tspan class="key">Traffic</tspan>.<tspan class="key">Public</tspan>:<tspan class="dots"> ............................ </tspan><tspan class="value">11/13 updated</tspan></tspan>
 <tspan x="440" y="635"><tspan class="key">Views</tspan>.<tspan class="key">14d</tspan>:<tspan class="dots"> ............ </tspan><tspan class="value">114</tspan><tspan class="dots"> | </tspan><tspan class="key">Clones</tspan>.<tspan class="key">14d</tspan>:<tspan class="dots"> .......... </tspan><tspan class="value">1,939</tspan></tspan>
 <tspan x="440" y="655"><tspan class="key">Views</tspan>.<tspan class="key">tracked</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">128</tspan><tspan class="dots"> | </tspan><tspan class="key">Clones</tspan>.<tspan class="key">tracked</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">2,016</tspan></tspan>
