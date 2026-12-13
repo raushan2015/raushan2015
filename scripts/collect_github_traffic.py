@@ -35,6 +35,10 @@ class RepositoryBlockedError(GitHubApiError):
     pass
 
 
+class RepositoryUnavailableError(GitHubApiError):
+    pass
+
+
 def api_get(repository: str, endpoint: str = "") -> dict | list:
     encoded_repo = urllib.parse.quote(repository, safe="/")
     url = f"{API_ROOT}/repos/{encoded_repo}"
@@ -57,6 +61,8 @@ def api_get(repository: str, endpoint: str = "") -> dict | list:
     except urllib.error.HTTPError as error:
         if error.code == 451:
             raise RepositoryBlockedError(f"GitHub blocked access to {repository} (HTTP 451)") from error
+        if error.code == 404 and not endpoint:
+            raise RepositoryUnavailableError(f"GitHub cannot find or access {repository} (HTTP 404)") from error
         detail = error.read().decode("utf-8", errors="replace")
         raise GitHubApiError(
             f"{repository} / {endpoint}: HTTP {error.code}: {detail[:500]}"
@@ -287,7 +293,7 @@ def main() -> int:
     for repository in repositories:
         try:
             metadata = api_get(repository)
-        except RepositoryBlockedError as error:
+        except (RepositoryBlockedError, RepositoryUnavailableError) as error:
             print(f"Skipping repository: {error}", file=sys.stderr)
             continue
         if metadata.get("private") is False and metadata.get("visibility") == "public":

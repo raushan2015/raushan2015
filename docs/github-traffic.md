@@ -20,7 +20,11 @@ The server's `raushan2015-traffic.timer` starts collection at 13:20 Japan
 time (04:20 UTC) each day. It catches up after downtime. The service uses
 the server's GitHub CLI login to read traffic, refresh the README and both
 cards in a temporary checkout, and push the generated files to `main`.
-GitHub-blocked repositories (HTTP 451) are skipped during visibility checks.
+Repositories that GitHub blocks (HTTP 451) or cannot find or access (HTTP 404)
+are skipped during visibility checks. Their traffic is not queried or included
+in the newly published report until they can be verified as public again. Other
+visibility-check errors, including authentication and network errors, fail the
+run so that they remain visible in the service logs.
 
 Run `systemctl start raushan2015-traffic.service` for an immediate refresh.
 Use `journalctl -u raushan2015-traffic.service` for logs and
