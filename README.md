@@ -1,13 +1,13 @@
 <a href="https://www.raushan7.com.np">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushan2015/raushan2015/f3c927dfe7c59503c6e49abfeb07f49e69801f5f/dark_mode.svg">
-    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds TECHSHAN and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/f3c927dfe7c59503c6e49abfeb07f49e69801f5f/light_mode.svg">
+    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds Servix and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/f3c927dfe7c59503c6e49abfeb07f49e69801f5f/light_mode.svg">
   </picture>
 </a>
 
 ## Projects
 
-### 🖥️ [TECHSHAN](https://techshan.app) · server management software
+### 🖥️ [Servix](https://techshan.app) · server management software
 
 A panel for your own Linux server: manage almost everything on it from the browser instead of over SSH, or ask the built-in AI assistant to do it. It runs on your machine, and your data stays there.
 
@@ -18,7 +18,7 @@ A panel for your own Linux server: manage almost everything on it from the brows
 | **Install** | One command, no Docker needed: `curl -fsSL https://techshan.app/install.sh \| sudo sh` |
 | **Stack** | TypeScript · NestJS · Next.js · PostgreSQL · Redis · BullMQ · pnpm + Turborepo monorepo |
 
-🔗 [techshan.app](https://techshan.app) · [github.com/raushan2015/techshan](https://github.com/raushan2015/techshan)
+🔗 [techshan.app](https://techshan.app) · [github.com/raushan2015/servix](https://github.com/raushan2015/servix)
 
 ### 📦 [TECHSHAN-IMS](https://ims.techshan.app) · inventory management software
 
@@ -82,7 +82,7 @@ flowchart LR
     R --> H[Linux host]
     H --> N[Nginx<br/>Reverse proxy + SSL]
     H --> PH[Pi-hole DNS]
-    N --> APP[TECHSHAN · TECHSHAN-IMS · Plex]
+    N --> APP[Servix · TECHSHAN-IMS · Plex]
     APP --> DB[(PostgreSQL · Redis · MinIO)]
 ```
 
@@ -98,7 +98,7 @@ When something breaks I don't guess. I check layer by layer (process → port �
 | **TOEIC 835** · **JLPT N3** | 2024 |
 
 <p align="center">
-  <a href="https://techshan.app"><img src="https://img.shields.io/badge/TECHSHAN-techshan.app-16a34a?style=flat-square&logo=linux&logoColor=white" alt="TECHSHAN" /></a>
+  <a href="https://techshan.app"><img src="https://img.shields.io/badge/Servix-techshan.app-16a34a?style=flat-square&logo=linux&logoColor=white" alt="Servix" /></a>
   <a href="https://www.raushan7.com.np"><img src="https://img.shields.io/badge/Portfolio-raushan7.com.np-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:mail@raushan7.com.np"><img src="https://img.shields.io/badge/Email-mail%40raushan7.com.np-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/raushan2015"><img src="https://img.shields.io/badge/LinkedIn-raushan2015-0A66C2?style=flat-square" alt="LinkedIn" /></a>
