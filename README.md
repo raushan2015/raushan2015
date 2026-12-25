@@ -1,7 +1,7 @@
 <a href="https://www.raushan7.com.np">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushan2015/raushan2015/9b6dc60b48b01e76bcac0248f4cccf55df7a255f/dark_mode.svg">
-    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds Servix and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/9b6dc60b48b01e76bcac0248f4cccf55df7a255f/light_mode.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raushan2015/raushan2015/4c66cf6d197823604098a1e0ee08334fb3cafa51/dark_mode.svg">
+    <img alt="Raushan Kumar Chaudhary: infrastructure engineer and full-stack developer in Japan. Runs a home lab on Linux, Docker and Nginx, and builds Servix and TECHSHAN-IMS." src="https://raw.githubusercontent.com/raushan2015/raushan2015/4c66cf6d197823604098a1e0ee08334fb3cafa51/light_mode.svg">
   </picture>
 </a>
 
