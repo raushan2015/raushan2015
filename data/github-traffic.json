@@ -373,6 +373,16 @@
             "count": 16,
             "uniques": 8
           }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 29,
+            "uniques": 15
+          }
         }
       },
       "snapshots": {
@@ -1567,6 +1577,69 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 30,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 335,
+            "uniques": 124
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 5,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/raushan2015",
+              "title": "Overview",
+              "count": 10,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/actions/workflows/collect-github-traffic.yml",
+              "title": "/actions/workflows/collect-github-traffic.yml",
+              "count": 9,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/actions",
+              "title": "/actions",
+              "count": 5,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/actions/runs/49459662446",
+              "title": "/actions/runs/49459662446",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/actions/runs/51556053247",
+              "title": "/actions/runs/51556053247",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/actions/runs/51556053247/job/159339462936",
+              "title": "/actions/runs/51556053247/job/159339462936",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/raushan2015/branches",
+              "title": "/branches",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -1950,6 +2023,16 @@
           "clones": {
             "count": 3,
             "uniques": 3
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 41,
+            "uniques": 13
           }
         }
       },
@@ -2591,6 +2674,20 @@
           },
           "referrers": [],
           "popular_paths": []
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 81,
+            "uniques": 38
+          },
+          "referrers": [],
+          "popular_paths": []
         }
       }
     },
@@ -2964,6 +3061,16 @@
           "clones": {
             "count": 0,
             "uniques": 0
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
           }
         }
       },
@@ -3723,6 +3830,69 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 12,
+            "uniques": 2
+          },
+          "clones": {
+            "count": 11851,
+            "uniques": 11
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 3,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/rea",
+              "title": "Overview",
+              "count": 4,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/tree/main",
+              "title": "/tree/main",
+              "count": 3,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/actions",
+              "title": "/actions",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/actions/runs/50285933887",
+              "title": "/actions/runs/50285933887",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/actions/runs/50285933887/job/155104465936",
+              "title": "/actions/runs/50285933887/job/155104465936",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/actions/runs/50285933887/job/155110393440",
+              "title": "/actions/runs/50285933887/job/155110393440",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/rea/actions/runs/50285933887/job/155111694339",
+              "title": "/actions/runs/50285933887/job/155111694339",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -4089,6 +4259,16 @@
           }
         },
         "2026-12-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
+          }
+        },
+        "2026-12-27": {
           "views": {
             "count": 0,
             "uniques": 0
@@ -4727,6 +4907,33 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 6,
+            "uniques": 6
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 2,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/mactahoe-ubuntu",
+              "title": "Overview",
+              "count": 2,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -5110,6 +5317,16 @@
           "clones": {
             "count": 1,
             "uniques": 1
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
           }
         }
       },
@@ -5752,6 +5969,20 @@
           },
           "referrers": [],
           "popular_paths": []
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 39,
+            "uniques": 22
+          },
+          "referrers": [],
+          "popular_paths": []
         }
       }
     },
@@ -6125,6 +6356,16 @@
           "clones": {
             "count": 1,
             "uniques": 1
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
           }
         }
       },
@@ -6816,6 +7057,39 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 581,
+            "uniques": 27
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 1,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/freevideo",
+              "title": "Overview",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/freevideo/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -7189,6 +7463,16 @@
           "clones": {
             "count": 3,
             "uniques": 3
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 0,
+            "uniques": 0
           }
         }
       },
@@ -7978,6 +8262,39 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 2,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 648,
+            "uniques": 21
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 1,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/phonebox",
+              "title": "Overview",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/phonebox/tree/main",
+              "title": "/tree/main",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -8351,6 +8668,16 @@
           "clones": {
             "count": 0,
             "uniques": 0
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
           }
         }
       },
@@ -8994,6 +9321,20 @@
           },
           "referrers": [],
           "popular_paths": []
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 9,
+            "uniques": 9
+          },
+          "referrers": [],
+          "popular_paths": []
         }
       }
     },
@@ -9360,6 +9701,16 @@
           }
         },
         "2026-12-26": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 1,
+            "uniques": 1
+          }
+        },
+        "2026-12-27": {
           "views": {
             "count": 0,
             "uniques": 0
@@ -10076,6 +10427,45 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 8,
+            "uniques": 1
+          },
+          "clones": {
+            "count": 226,
+            "uniques": 28
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 2,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/ai-engineering-from-scratch",
+              "title": "Overview",
+              "count": 5,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/ai-engineering-from-scratch/tree/main",
+              "title": "/tree/main",
+              "count": 2,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/ai-engineering-from-scratch/actions",
+              "title": "/actions",
+              "count": 1,
+              "uniques": 1
+            }
+          ]
         }
       }
     },
@@ -10389,6 +10779,16 @@
           "clones": {
             "count": 5,
             "uniques": 5
+          }
+        },
+        "2026-12-27": {
+          "views": {
+            "count": 0,
+            "uniques": 0
+          },
+          "clones": {
+            "count": 2,
+            "uniques": 2
           }
         }
       },
@@ -11782,11 +12182,107 @@
               "uniques": 1
             }
           ]
+        },
+        "2026-12-29": {
+          "collected_at": "2026-12-29T03:54:19.660589+00:00",
+          "window": "GitHub's latest 14 days at collection time",
+          "views": {
+            "count": 102,
+            "uniques": 40
+          },
+          "clones": {
+            "count": 522,
+            "uniques": 184
+          },
+          "referrers": [
+            {
+              "referrer": "github.com",
+              "count": 8,
+              "uniques": 4
+            },
+            {
+              "referrer": "l.facebook.com",
+              "count": 7,
+              "uniques": 6
+            },
+            {
+              "referrer": "facebook.com",
+              "count": 2,
+              "uniques": 1
+            },
+            {
+              "referrer": "lm.facebook.com",
+              "count": 1,
+              "uniques": 1
+            }
+          ],
+          "popular_paths": [
+            {
+              "path": "/raushan2015/servix",
+              "title": "Overview",
+              "count": 34,
+              "uniques": 16
+            },
+            {
+              "path": "/raushan2015/servix/blob/main/docs/images/dashboard.png",
+              "title": "/blob/main/docs/images/dashboard.png",
+              "count": 8,
+              "uniques": 7
+            },
+            {
+              "path": "/raushan2015/servix/releases/tag/v1.2.1",
+              "title": "/releases/tag/v1.2.1",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "path": "/raushan2015/servix/releases/tag/v1.3.4",
+              "title": "/releases/tag/v1.3.4",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "path": "/raushan2015/servix/releases/tag/v1.1.0",
+              "title": "/releases/tag/v1.1.0",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "path": "/raushan2015/servix/releases/tag/v1.2.0",
+              "title": "/releases/tag/v1.2.0",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "path": "/raushan2015/servix/releases/tag/v1.2.2",
+              "title": "/releases/tag/v1.2.2",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "path": "/raushan2015/servix/blob/main/docs/images/monitoring.png",
+              "title": "/blob/main/docs/images/monitoring.png",
+              "count": 3,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/servix/branches",
+              "title": "/branches",
+              "count": 3,
+              "uniques": 1
+            },
+            {
+              "path": "/raushan2015/servix/tree/dev",
+              "title": "/tree/dev",
+              "count": 3,
+              "uniques": 1
+            }
+          ]
         }
       }
     }
   },
-  "last_collected_at": "2026-12-28T04:20:07.143406+00:00",
+  "last_collected_at": "2026-12-29T03:54:19.660589+00:00",
   "repositories_configured": [
     "raushan2015/raushan2015",
     "raushan2015/servix",
