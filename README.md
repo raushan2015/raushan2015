@@ -44,24 +44,24 @@ Aggregated traffic for my public repositories, collected automatically from GitH
 | Public repositories verified | 10 |
 | Repositories updated this run | 10/10 |
 | Tracked view events | **283** |
-| Tracked clone events | **17,036** |
-| 14-day view events (updated repositories) | 158 |
-| 14-day clone events (updated repositories) | 14,298 |
+| Tracked clone events | **17,117** |
+| 14-day view events (updated repositories) | 157 |
+| 14-day clone events (updated repositories) | 14,243 |
 | Tracking began | 2026-11-19 |
-| Last successful collection run | 2026-12-29 04:20 UTC |
+| Last successful collection run | 2026-12-30 04:20 UTC |
 
 | Public repository | Tracked views | Tracked clones | Latest 14-day views (unique) | Latest 14-day clones (unique) | Sampled (UTC) |
 |---|---:|---:|---:|---:|---:|
-| [raushan2015](https://github.com/raushan2015/raushan2015) | 49 | 627 | 30 (1) | 335 (124) | 2026-12-29 |
-| [servix](https://github.com/raushan2015/servix) | 164 | 801 | 102 (40) | 522 (184) | 2026-12-29 |
-| [Pocket-Diary](https://github.com/raushan2015/Pocket-Diary) | 8 | 278 | 0 (0) | 81 (38) | 2026-12-29 |
-| [rea](https://github.com/raushan2015/rea) | 12 | 11,852 | 12 (2) | 11,851 (11) | 2026-12-29 |
-| [mactahoe-ubuntu](https://github.com/raushan2015/mactahoe-ubuntu) | 4 | 64 | 2 (1) | 6 (6) | 2026-12-29 |
-| [techshan-home](https://github.com/raushan2015/techshan-home) | 5 | 94 | 0 (0) | 39 (22) | 2026-12-29 |
-| [freevideo](https://github.com/raushan2015/freevideo) | 5 | 637 | 2 (1) | 581 (27) | 2026-12-29 |
-| [phonebox](https://github.com/raushan2015/phonebox) | 8 | 702 | 2 (1) | 648 (21) | 2026-12-29 |
-| [dualboot-switch](https://github.com/raushan2015/dualboot-switch) | 15 | 71 | 0 (0) | 9 (9) | 2026-12-29 |
-| [ai-engineering-from-scratch](https://github.com/raushan2015/ai-engineering-from-scratch) | 13 | 1,910 | 8 (1) | 226 (28) | 2026-12-29 |
+| [raushan2015](https://github.com/raushan2015/raushan2015) | 49 | 638 | 30 (1) | 314 (115) | 2026-12-30 |
+| [servix](https://github.com/raushan2015/servix) | 164 | 822 | 101 (39) | 444 (151) | 2026-12-30 |
+| [Pocket-Diary](https://github.com/raushan2015/Pocket-Diary) | 8 | 324 | 0 (0) | 127 (50) | 2026-12-30 |
+| [rea](https://github.com/raushan2015/rea) | 12 | 11,852 | 12 (2) | 11,851 (11) | 2026-12-30 |
+| [mactahoe-ubuntu](https://github.com/raushan2015/mactahoe-ubuntu) | 4 | 66 | 2 (1) | 8 (8) | 2026-12-30 |
+| [techshan-home](https://github.com/raushan2015/techshan-home) | 5 | 95 | 0 (0) | 40 (23) | 2026-12-30 |
+| [freevideo](https://github.com/raushan2015/freevideo) | 5 | 637 | 2 (1) | 581 (27) | 2026-12-30 |
+| [phonebox](https://github.com/raushan2015/phonebox) | 8 | 702 | 2 (1) | 648 (21) | 2026-12-30 |
+| [dualboot-switch](https://github.com/raushan2015/dualboot-switch) | 15 | 71 | 0 (0) | 9 (9) | 2026-12-30 |
+| [ai-engineering-from-scratch](https://github.com/raushan2015/ai-engineering-from-scratch) | 13 | 1,910 | 8 (1) | 221 (25) | 2026-12-30 |
 
 *Tracked totals are sums of saved daily events since monitoring began; they are not GitHub lifetime totals. The latest 14-day columns show GitHub's rolling window at the most recent successful collection for each repository. Summary 14-day totals and card totals include only repositories refreshed in this run; stale rows retain their previous sample dates. Unique counts are repository/window-level figures and must not be added across days or repositories to infer distinct people.*
 
